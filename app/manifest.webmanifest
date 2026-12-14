@@ -1,0 +1,21 @@
+{
+  "name": "Mt Ascension Gastropub",
+  "short_name": "Mt Ascension",
+  "description": "Menu, taps, events and ordering for Mt Ascension Gastropub in downtown Helena, Montana.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbfaf7",
+  "theme_color": "#a92084",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Menu", "url": "./#/menu" },
+    { "name": "On tap", "url": "./#/taps" },
+    { "name": "Events", "url": "./#/events" }
+  ]
+}

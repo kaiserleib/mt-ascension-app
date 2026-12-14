@@ -1,0 +1,346 @@
+{
+ "advisories": [
+  "*Consuming raw or undercooked, meats, poultry, shellfish, or eggs, may increase your risk of foodborne illness",
+  "**May contain shellfish"
+ ],
+ "happyHour": {
+  "deals": [
+   {
+    "deal": "$6.00",
+    "items": [
+     "Popcorn Chicken",
+     "Hand Cut Fries",
+     "Chips & Salsa",
+     "House Salad",
+     "Pulled Pork Slider",
+     "Pretzel Bites & Beer Cheese"
+    ],
+    "what": "Apps"
+   },
+   {
+    "deal": "$1 off",
+    "items": [],
+    "what": "Beers"
+   }
+  ],
+  "when": [
+   "Monday - Thursday 2:00 PM - 5:00 PM",
+   "Friday All Day!"
+  ]
+ },
+ "pdf": "https://www.mtascension.com/_files/ugd/4b0b3d_35fc0a9a2afe4fa5904c0d0aee03e502.pdf",
+ "sections": [
+  {
+   "footnotes": [],
+   "id": "shared-plates",
+   "items": [
+    {
+     "advisory": false,
+     "description": "Crispy wings tossed in your choice of Buffalo, BBQ, Korean BBQ, Hot Honey, or Alabama White Sauce. Served with hot honey pickled carrots and cauliflower, celery and ranch or blue cheese. Add fries for $2 or house salad for $5.",
+     "id": "shared-plates--wings",
+     "name": "Wings",
+     "options": [
+      {
+       "label": "6",
+       "price": 12.0
+      },
+      {
+       "label": "12",
+       "price": 23.0
+      }
+     ],
+     "price": 12.0
+    },
+    {
+     "advisory": false,
+     "description": "House fried corn tortilla chips served with fresh salsa. Add Daisy Hill queso for $2.",
+     "id": "shared-plates--chips-salsa",
+     "name": "Chips & Salsa",
+     "options": [],
+     "price": 7.0
+    },
+    {
+     "advisory": false,
+     "description": "Basket of pretzel bites served with house made Daisy Hill queso.",
+     "id": "shared-plates--pretzel-bites-beer-cheese",
+     "name": "Pretzel Bites & Beer Cheese",
+     "options": [],
+     "price": 9.0
+    },
+    {
+     "advisory": false,
+     "description": "Seasoned and lightly battered fried cauliflower bites, served with spicy peanut sauce**.",
+     "id": "shared-plates--curry-cauliflower-bites",
+     "name": "Curry Cauliflower Bites",
+     "options": [],
+     "price": 9.0
+    },
+    {
+     "advisory": false,
+     "description": "Crisp handcut potatoes fried to golden perfection, served with your choice of dipping sauce.",
+     "id": "shared-plates--house-cut-fries",
+     "name": "House Cut Fries",
+     "options": [
+      {
+       "label": "Small",
+       "price": 6.0
+      },
+      {
+       "label": "Large",
+       "price": 12.0
+      }
+     ],
+     "price": 6.0
+    },
+    {
+     "advisory": false,
+     "description": "Basket of beer battered crispy fried onion rings.",
+     "id": "shared-plates--beer-battered-onion-rings",
+     "name": "Beer Battered Onion Rings",
+     "options": [],
+     "price": 7.0
+    },
+    {
+     "advisory": false,
+     "description": "Endives stuffed with korean-style pork, tangy slaw, pickled red onions and green onion. Served with a side of spicy peanut sauce**",
+     "id": "shared-plates--korean-lettuce-boats",
+     "name": "Korean Lettuce Boats",
+     "options": [],
+     "price": 13.0
+    },
+    {
+     "advisory": false,
+     "description": "Handcut fries smothered in our Daisy Hill queso. Topped with Daily's bacon and chives.",
+     "id": "shared-plates--smothered-fries",
+     "name": "Smothered Fries",
+     "options": [],
+     "price": 13.0
+    },
+    {
+     "advisory": false,
+     "description": "A snack sized sammie on a brioche bun! Choice of: Deluxe Burger, BBQ pulled pork, or Spicy Asian+ pulled pork. Served with a side of fries.",
+     "id": "shared-plates--slider",
+     "name": "Slider",
+     "options": [],
+     "price": 8.0
+    },
+    {
+     "advisory": false,
+     "description": "Crispy bite sized chicken pieces breaded and fried in house and served with a side of fries. Make them saucy for $2!",
+     "id": "shared-plates--popcorn-chicken",
+     "name": "Popcorn Chicken",
+     "options": [
+      {
+       "label": "Small",
+       "price": 9.0
+      },
+      {
+       "label": "Large",
+       "price": 15.0
+      }
+     ],
+     "price": 9.0
+    },
+    {
+     "advisory": false,
+     "description": "House fried corn tortilla chips loaded with tomatoes, black beans, red onion, jalapenos, cheddar cheese, Daisy Hill queso and poblano crema. Served with a side of salsa. Add taco meat, shredded chicken, or pulled pork for $5. Add portobella mushrooms for $3",
+     "id": "shared-plates--nachos",
+     "name": "Nachos",
+     "options": [
+      {
+       "label": "Small",
+       "price": 8.0
+      },
+      {
+       "label": "Large",
+       "price": 13.0
+      }
+     ],
+     "price": 8.0
+    },
+    {
+     "advisory": false,
+     "description": "House cut fries served with cheese curds and house made Italian-style gravy.",
+     "id": "shared-plates--poutine",
+     "name": "Poutine",
+     "options": [],
+     "price": 14.0
+    },
+    {
+     "advisory": false,
+     "description": "Seasoned and beer battered fried cheese curds, served with your choice of dipping sauce.",
+     "id": "shared-plates--fried-cheese-curds",
+     "name": "Fried Cheese Curds",
+     "options": [],
+     "price": 12.0
+    },
+    {
+     "advisory": false,
+     "description": "Three white corn tortillas filled with tender Korean roast pork, crunchy Korean slaw, pickled red onions, roasted poblano crema, cotija, fresh cilantro and a lime wedge.",
+     "id": "shared-plates--street-tacos",
+     "name": "Street Tacos",
+     "options": [],
+     "price": 13.0
+    }
+   ],
+   "name": "Shared Plates",
+   "notes": []
+  },
+  {
+   "footnotes": [],
+   "id": "green-medleys",
+   "items": [
+    {
+     "advisory": false,
+     "description": "Field greens, pickled red onion, seasonal microgreens, tomato and candied pecans. Served with tarragon-oregano vinaigrette.",
+     "id": "green-medleys--house-salad",
+     "name": "House Salad",
+     "options": [
+      {
+       "label": "Small",
+       "price": 7.0
+      },
+      {
+       "label": "Large",
+       "price": 13.0
+      }
+     ],
+     "price": 7.0
+    },
+    {
+     "advisory": false,
+     "description": "Salad greens, finely shredded cabbage and carrots, and pickled red onion dressed with both our house made chili and spicy peanut sauces, then topped with sesame seeds.",
+     "id": "green-medleys--spicy-asian-salad",
+     "name": "Spicy Asian Salad",
+     "options": [],
+     "price": 14.0
+    },
+    {
+     "advisory": false,
+     "description": "Field greens, topped with choice of taco meat or shredded chicken, pickled red onion, salsa, black beans, cheddar cheese, crushed tortilla chips and poblano crema.",
+     "id": "green-medleys--taco-salad",
+     "name": "Taco Salad",
+     "options": [],
+     "price": 16.0
+    }
+   ],
+   "name": "Green Medleys",
+   "notes": [
+    "Add shredded chicken, fried chicken, or fried pork cutlet $5"
+   ]
+  },
+  {
+   "footnotes": [
+    "Add Daily's Bacon for $2",
+    "Sub gluten free bun $1 | Sub black bean patty",
+    "House made sauces $1",
+    "(ranch, blue cheese, fry sauce, spicy peanut sauce, garlic aioli*, Alabama White Sauce, chili sauce, tarragon oregano, Korean BBQ, buffalo, sweet chili, house vinaigrette",
+    "$2 beer cheese queso, peanut sauce"
+   ],
+   "id": "main-meals",
+   "items": [
+    {
+     "advisory": true,
+     "description": "Wagyu beef patty with lettuce, red onion, tomato, choice of cheese, and garlic aioli*. Served on a brioche bun.",
+     "id": "main-meals--deluxe-burger",
+     "name": "Deluxe Burger",
+     "options": [],
+     "price": 20.0
+    },
+    {
+     "advisory": true,
+     "description": "Wagyu beef patty topped with roasted portobello mushrooms, swiss cheese and garlic aioli*. Served on a brioche bun.",
+     "id": "main-meals--portobello-swiss-burger",
+     "name": "Portobello Swiss Burger",
+     "options": [],
+     "price": 20.0
+    },
+    {
+     "advisory": false,
+     "description": "House made black bean patty topped with lettuce, red onion, tomatoc, choice of cheese and garlic aioli*. Served on a brioche bun.",
+     "id": "main-meals--garden-burger",
+     "name": "Garden Burger",
+     "options": [],
+     "price": 16.0
+    },
+    {
+     "advisory": false,
+     "description": "Wagyu beef patty topped with roasted poblano peppers, choice of cheese and garlic aioli*. Served on a brioche bun.",
+     "id": "main-meals--green-chili-burger",
+     "name": "Green Chili Burger",
+     "options": [],
+     "price": 20.0
+    },
+    {
+     "advisory": false,
+     "description": "Schnitzel tenderized and breaded in house with red onion, pickles, mustard and mayo. Served on a brioche bun.",
+     "id": "main-meals--montana-pork-chop-sammie",
+     "name": "Montana Pork Chop Sammie",
+     "options": [],
+     "price": 16.0
+    },
+    {
+     "advisory": false,
+     "description": "Seasoned chicken with house made hot honey sauce and pepperjack cheese. Served on a hoagie roll. Add grilled onions for $1.",
+     "id": "main-meals--hot-honey-chicken-cheesesteak",
+     "name": "Hot Honey Chicken Cheesesteak",
+     "options": [],
+     "price": 17.0
+    },
+    {
+     "advisory": false,
+     "description": "Slow roasted pork with your choice of house BBQ or spicy Asian BBQ, tangy cabbage and carrot slaw and chili sauce. Served on a brioche bun.",
+     "id": "main-meals--pulled-pork-sammie",
+     "name": "Pulled Pork Sammie",
+     "options": [],
+     "price": 16.0
+    },
+    {
+     "advisory": false,
+     "description": "Dredged and fried chicken thigh topped with jalapenos, bacon, and house mayo. Served on a brioche bun.",
+     "id": "main-meals--spicy-chicken-sammie",
+     "name": "Spicy Chicken Sammie",
+     "options": [],
+     "price": 17.0
+    },
+    {
+     "advisory": false,
+     "description": "Shredded or fried chicken tossed with buffalo sauce, spring mix, red onion and blue cheese dressing, wrapped in a flour tortilla.",
+     "id": "main-meals--buffalo-chicken-wrap",
+     "name": "Buffalo Chicken Wrap",
+     "options": [],
+     "price": 16.0
+    },
+    {
+     "advisory": false,
+     "description": "Shredded or fried chicken, bacon, spring mix, tomato, and pickled red onion and ranch dressing, wrapped in a flour tortilla.",
+     "id": "main-meals--chicken-bacon-ranch-wrap",
+     "name": "Chicken Bacon Ranch Wrap",
+     "options": [],
+     "price": 16.0
+    },
+    {
+     "advisory": false,
+     "description": "Fried chicken thigh topped with pickles, red onion, and house made Alabama white sauce. Served on a brioche bun.",
+     "id": "main-meals--bama-sammie",
+     "name": "Bama Sammie",
+     "options": [],
+     "price": 16.0
+    },
+    {
+     "advisory": false,
+     "description": "Hand tenderized pork tenderloin breaded in house, then fried. Served with a lemon wedge. Make it a Jagerschnitzel with house made mushroom gravy for $2.",
+     "id": "main-meals--house-breaded-schnitzel",
+     "name": "House-Breaded Schnitzel",
+     "options": [],
+     "price": 17.0
+    }
+   ],
+   "name": "Main Meals",
+   "notes": [
+    "Served with fries. Sub a house salad for $2 or smothered fries for $3. Sub gluten free bun $1. Sub any burger patty for a house made black bean patty."
+   ]
+  }
+ ],
+ "served": "Food served every day from 11:30am - 8pm"
+}

@@ -1,0 +1,44 @@
+# Publishes app/ to GitHub Pages, and re-reads mtascension.com every hour so
+# the published menu, taps and events follow the website.
+name: Publish web app
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scraper/requirements.txt
+      - name: Refresh content from the website
+        # If the site is unreachable or a page no longer parses, publish the
+        # copy committed in the repo instead of failing the deploy.
+        run: |
+          python scraper/scrape_wix.py || echo "::warning::Scrape failed; publishing the committed content."
+      - run: python -m unittest discover tests
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+      - id: deploy
+        uses: actions/deploy-pages@v4

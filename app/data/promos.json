@@ -1,0 +1,25 @@
+[
+ {
+  "id": "sample-first-round",
+  "sample": true,
+  "title": "Your first app order: 10% off",
+  "body": "Thanks for downloading. Take 10% off your first order from the app.",
+  "code": "FIRSTROUND",
+  "kind": "percent",
+  "value": 10,
+  "expires": "2027-03-31T23:59:00-06:00",
+  "sentAt": "2026-12-14T10:00:00-07:00"
+ },
+ {
+  "id": "sample-trivia",
+  "sample": true,
+  "title": "Trivia night fuel",
+  "body": "Playing trivia Monday at 6? $5 off any order of $25 or more.",
+  "code": "TRIVIA5",
+  "kind": "amount",
+  "value": 5,
+  "minSubtotal": 25,
+  "expires": "2027-01-31T23:59:00-07:00",
+  "sentAt": "2026-12-12T16:00:00-07:00"
+ }
+]

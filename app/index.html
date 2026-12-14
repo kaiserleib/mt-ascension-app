@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mt Ascension Gastropub</title>
+<meta name="description" content="Menu, taps, events and ordering for Mt Ascension Gastropub in downtown Helena, Montana.">
+<meta name="theme-color" content="#a92084">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mt Ascension">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bison-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="shell">
+  <header id="topbar">
+    <a href="#/" class="brand" aria-label="Mt Ascension Gastropub, home">
+      <img src="assets/img/logo.png" alt="Mt Ascension Gastropub" width="900" height="355">
+    </a>
+    <a href="#/deals" class="bell" aria-label="Deals and notifications">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4 16v1h16v-1l-2-3.5V9a6 6 0 0 0-6-6Zm-2.2 16a2.3 2.3 0 0 0 4.4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="dot" id="bell-dot" hidden></span>
+    </a>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <a id="cartbar" href="#/order" hidden></a>
+
+  <nav id="tabs" aria-label="Main">
+    <a href="#/" data-tab="home"><span class="ico" data-ico="home"></span>Home</a>
+    <a href="#/menu" data-tab="menu"><span class="ico" data-ico="eat"></span>Eat Up</a>
+    <a href="#/taps" data-tab="taps"><span class="ico" data-ico="drink"></span>Drink Up</a>
+    <a href="#/events" data-tab="events"><span class="ico" data-ico="meet"></span>Meet Up</a>
+    <a href="#/deals" data-tab="deals"><span class="ico" data-ico="deal"></span>Deals</a>
+  </nav>
+</div>
+
+<div id="sheet-root"></div>
+<div id="push-root" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+ "address": "317 Cruse Ave, Helena, MT 59601",
+ "hours": "Everyday 12-8pm",
+ "images": {
+  "building": "assets/img/building.jpg",
+  "deck": "assets/img/deck.jpg",
+  "hero-bar": "assets/img/hero-bar.jpg",
+  "hero-burger": "assets/img/hero-burger.jpg",
+  "hero-cheers": "assets/img/hero-cheers.jpg",
+  "hero-rooftop": "assets/img/hero-rooftop.jpg",
+  "hero-taps": "assets/img/hero-taps.jpg",
+  "logo": "assets/img/logo.png",
+  "logo-circle": "assets/img/logo-circle.png",
+  "logo-icon": "assets/img/logo-icon.png",
+  "pint": "assets/img/pint.jpg",
+  "wings": "assets/img/wings.jpg"
+ },
+ "links": {
+  "facebook": "https://www.facebook.com/MtAscensionBrewing",
+  "giftCards": "https://order.toasttab.com/egiftcards/mt-ascension-gastropub-317-cruse-avenue",
+  "instagram": "https://www.instagram.com/mtascensionbrewing/",
+  "newsletter": "https://www.toasttab.com/mt-ascension-gastropub-317-cruse-avenue/marketing-signup",
+  "review": "https://g.page/r/CfCBp_-tkwiYEBM/review",
+  "toastOrdering": "https://order.toasttab.com/online/mt-ascension-gastropub-317-cruse-avenue",
+  "website": "https://www.mtascension.com"
+ },
+ "name": "Mt Ascension Gastropub",
+ "phone": "406.442.9501",
+ "tagline": "A community-enhanced gastropub and brewery in downtown Helena, Montana with epic views and craft cuisine."
+}

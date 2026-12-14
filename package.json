@@ -1,0 +1,19 @@
+{
+  "name": "mt-ascension-app",
+  "private": true,
+  "description": "Store wrappers for the Mt Ascension Gastropub web app (phase 2).",
+  "scripts": {
+    "serve": "python3 -m http.server 8765 --directory app",
+    "scrape": "python3 scraper/scrape_wix.py",
+    "test": "python3 -m unittest discover tests"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/ios": "^6.0.0",
+    "@capacitor/push-notifications": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}

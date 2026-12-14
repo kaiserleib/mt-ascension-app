@@ -1,0 +1,175 @@
+{
+ "sections": [
+  {
+   "id": "flagships",
+   "items": [
+    {
+     "abv": 6.7,
+     "details": [
+      "Made with 100% Montana ingredients.",
+      "*2% of all sales are donated to PPLT"
+     ],
+     "ibu": 65,
+     "id": "happy-trails-ipa",
+     "image": "assets/img/beer-happy-trails-ipa.png",
+     "name": "Happy Trails IPA",
+     "notes": [
+      "Dank",
+      "Luscious",
+      "Big Tropical"
+     ]
+    },
+    {
+     "abv": 5.0,
+     "details": [
+      "Made with 100% Montana ingredients."
+     ],
+     "ibu": 28,
+     "id": "rent-money-hazy-pale",
+     "image": "assets/img/beer-rent-money-hazy-pale.png",
+     "name": "Rent Money Hazy Pale",
+     "notes": [
+      "Melon",
+      "Citrus",
+      "Medium-Bodied"
+     ]
+    },
+    {
+     "abv": 5.0,
+     "details": [
+      "Made with 100% Montana ingredients."
+     ],
+     "ibu": 19,
+     "id": "daisy-hill-kolsch-style-ale",
+     "image": "assets/img/beer-daisy-hill-kolsch-style-ale.png",
+     "name": "Daisy Hill Kolsch-Style Ale",
+     "notes": [
+      "Dry",
+      "Rusk",
+      "Delicate"
+     ]
+    },
+    {
+     "abv": 5.7,
+     "details": [],
+     "ibu": 35,
+     "id": "paydirt-coffee-stout",
+     "image": "assets/img/beer-paydirt-coffee-stout.png",
+     "name": "Paydirt Coffee Stout",
+     "notes": [
+      "Creamy",
+      "Coffee",
+      "Cocoa"
+     ]
+    },
+    {
+     "abv": 5.0,
+     "details": [
+      "Current flavor: Mango Lime",
+      "Made without gluten."
+     ],
+     "ibu": null,
+     "id": "easy-rider-seltzer",
+     "image": "assets/img/beer-easy-rider-seltzer.png",
+     "name": "Easy Rider Seltzer",
+     "notes": []
+    }
+   ],
+   "name": "Flagships"
+  },
+  {
+   "id": "seasonal",
+   "items": [
+    {
+     "abv": 4.7,
+     "details": [],
+     "ibu": 25,
+     "id": "botas-oscuras-dark-mexican-lager",
+     "image": null,
+     "name": "Botas Oscuras Dark Mexican Lager",
+     "notes": []
+    },
+    {
+     "abv": 5.0,
+     "details": [],
+     "ibu": 19,
+     "id": "hidden-lake-helles",
+     "image": null,
+     "name": "Hidden Lake Helles",
+     "notes": []
+    },
+    {
+     "abv": 5.3,
+     "details": [],
+     "ibu": 16,
+     "id": "spinx-mountain-egyptian-ale",
+     "image": null,
+     "name": "Spinx Mountain Egyptian Ale",
+     "notes": []
+    },
+    {
+     "abv": 6.2,
+     "details": [],
+     "ibu": 23,
+     "id": "black-forest-festbier",
+     "image": null,
+     "name": "Black Forest Festbier",
+     "notes": []
+    },
+    {
+     "abv": 6.9,
+     "details": [],
+     "ibu": 39,
+     "id": "refrigerator-canyon-cold-ipa",
+     "image": null,
+     "name": "Refrigerator Canyon Cold IPA",
+     "notes": []
+    },
+    {
+     "abv": 5.1,
+     "details": [],
+     "ibu": 17,
+     "id": "los-botas-picudas-mexican-lager",
+     "image": null,
+     "name": "Los Botas Picudas Mexican Lager",
+     "notes": []
+    }
+   ],
+   "name": "Seasonal"
+  },
+  {
+   "id": "wines-ciders",
+   "items": [
+    {
+     "id": "scarpetti-sangiovese",
+     "name": "Scarpetti Sangiovese"
+    },
+    {
+     "id": "stephanie-aviron-beaujolais-villages",
+     "name": "Stephanie Aviron Beaujolais Villages"
+    },
+    {
+     "id": "famille-perrin-rose",
+     "name": "Famille Perrin Rose"
+    },
+    {
+     "id": "dry-creek-chenin-blanc",
+     "name": "Dry Creek Chenin Blanc"
+    },
+    {
+     "id": "stem-very-dry-hard-cider",
+     "name": "Stem Very Dry Hard Cider"
+    },
+    {
+     "id": "freixenet-cava-mimosa",
+     "name": "Freixenet Cava Mimosa"
+    },
+    {
+     "id": "sake-bloody-samurai",
+     "name": "Sake Bloody Samurai"
+    }
+   ],
+   "name": "Wines & Ciders"
+  }
+ ]
+}
